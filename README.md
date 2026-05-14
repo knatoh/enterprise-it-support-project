@@ -1,4 +1,5 @@
 # Enterprise IT Support & Service Management Project
+**Jira Service Management | ITSM | Incident Management | SLA Tracking | Help Desk Operations | Microsoft 365 Support**
 
 ## Overview
 This project simulates a real-world enterprise IT Service Management (ITSM) environment using Jira Service Management. The project demonstrates structured help desk operations, incident management workflows, SLA-oriented support handling, operational reporting, and enterprise troubleshooting documentation.
@@ -65,22 +66,40 @@ The project includes operational dashboards and reports for:
 
 ## Project Screenshots
 
+## Project Screenshots
+
 ### Ticket Dashboard
-![Ticket Dashboard](01_Ticket_Dashboard/01_ticket_dashboard_overview.png)
+![Ticket Dashboard](overall.png)
 
-### Ticket Resolution Example
-![VPN Resolution](02_Ticket_Resolution/vpn-resolution-note.png)
+### VPN Resolution Example
+![VPN Resolution](VPN%20issue.png)
 
-### Created vs Resolved Report
-![Created vs Resolved](03_Reports_Analytics/created-vs-resolved.png)
+### Outlook Synchronization Incident
+![Outlook Failure](outlook%20failure%20screenshot.png)
 
-### Time to Resolution Report
-![Time to Resolution](03_Reports_Analytics/time-to-resolution.png)
+### Printer Resolution Example
+![Printer Resolution](printer%20resolution%20screenshot.png)
+
+### Microsoft Teams Microphone Incident
+![Teams Microphone](Team%20Microphone%20failure.png)
+
+### Wi-Fi Connectivity Incident
+![WiFi Resolution](wifi%20resolution%20screenshot.png)
 
 ### SLA Reporting
-![SLA Report](03_Reports_Analytics/sla-report.png)
-
+![SLA Report](Report%20SLA%20blench_4.png)
 ---
-
+## Professional Practices Demonstrated
+- ITIL-aligned support operations
+- Structured incident handling
+- Resolution note documentation
+- SLA-aware ticket management
+- Operational reporting and analytics
+- Enterprise troubleshooting workflows
+- End-user support simulation
+- Help desk process standardization
+---  
 ## Project Outcome
 This project strengthened practical understanding of enterprise IT support workflows, operational service management processes, structured troubleshooting, ticket prioritization, reporting, and documentation practices commonly used in modern help desk and IT operations environments.
+
+This project was developed as a practical simulation of enterprise IT support environments to strengthen operational readiness for IT Support, Help Desk, SOC, and Service Management roles.
